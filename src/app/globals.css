@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg-primary: #f0f4f8;
+  --bg-secondary: #e8edf2;
+  --bg-card: #ffffff;
+  --bg-input: #ffffff;
+  --border: #d1dae6;
+  --border-hover: #b0bec8;
+  --text-primary: #1a2636;
+  --text-secondary: #4a5568;
+  --text-muted: #8896a6;
+  --accent-blue: #0056a3;
+  --badge-cat-bg: #e8f0fb;
+  --badge-cat-text: #1a56a3;
+  --badge-cat-border: #b8d0ef;
+  --badge-price-bg: #e6f4ea;
+  --badge-price-text: #1a6b35;
+  --badge-price-border: #b2d9bf;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #0056a320;
+  color: #0056a3;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: #c0cdd8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a0b0be;
+}
